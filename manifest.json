@@ -1,0 +1,29 @@
+{
+  "appId": "fluentdeck",
+  "issuedAt": "2026-12-08T15:47:47Z",
+  "modules": [
+    {
+      "bytes": 90112,
+      "contentVersion": 2,
+      "issuedAt": "2026-12-08T07:55:51Z",
+      "minAppVersion": 1,
+      "moduleId": "core",
+      "schemaVersion": 1,
+      "sha256": "2cc513506e35018fdf7eef25aea2942463c49d0cb90ff2728a2e42e974953144",
+      "tier": "free",
+      "url": "http://127.0.0.1:8080/core_v2.sqlite"
+    },
+    {
+      "bytes": 98304,
+      "contentVersion": 1,
+      "issuedAt": "2026-12-08T15:47:47Z",
+      "minAppVersion": 1,
+      "moduleId": "premium-words",
+      "schemaVersion": 1,
+      "sha256": "e7a1d509bc287f4f05d737d6f54bce57deb938a1498edeaf5d91bbbc04a7172c",
+      "tier": "premium",
+      "url": "https://kerimDotNet.github.io/fluentdeck-content/premium-words_v1.sqlite"
+    }
+  ],
+  "sequence": 8
+}
